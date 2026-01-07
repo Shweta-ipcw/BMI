@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI_checker</title>
+    <style>
+    *{
+            margin: 0px;
+            padding: 0px;
+    }
+    body {
+        min-height: 100vh;
+        margin: 0;
+       background-color:azure;
+    }
+
+    h2 {
+        padding-top: 30px;
+        text-align: center;
+        font-size: 40px;
+    }
+    #para{
+        margin-top: 20px;
+        padding: 20px 60px;
+        font-size: 18px;
+    }
+    #inputs{
+        padding: 10px 450px;
+       font-size: 25px;
+    }
+    #weightIn{
+        padding: 10px 30px;
+    }
+    #heightIn{
+        padding:10px 30px;
+    }
+    #btn{
+       margin: 0px 275px;
+       font-size: 25px;
+       margin-top: 20px;
+       border-radius: 10px;
+       background-color:rgb(32, 230, 32);
+       padding: 5px;
+       font-weight: bold;
+       cursor: pointer;
+    }
+    #tableContent h3{ 
+        text-align: center;
+    }
+    #result{
+        font-size: 20px;
+        text-align: center;
+        margin-top: 20px;
+        background-color:aqua;
+        font-weight: bold;
+    }
+    table {
+        margin: 10px auto;
+        border-collapse: collapse;
+    }
+    th,td{
+        padding: 5px 10px;
+    }
+</style>
+
+</head>
+<body>
+    <h2>Check your BMI</h2>
+    <div id="para">
+<p>BMI Stands for <b>BODY MASS INDEX </b></p>
+    <p>Body mass index (BMI) is a value derived from the mass (weight) and height of a person. The BMI is defined as the body mass divided by the square of the body height, and is expressed in units of kg/m2, resulting from mass in kilograms (kg) and height in metres (m).
+</p>
+
+<div id="tableContent">
+    <h3>BMI Categories</h3>        
+<table border="1">
+           <tr>
+            <th>BMI Range</th>
+            <th>Category</th>
+           </tr>
+           <tr>
+            <td>Less than 18.5</td>
+            <td>Underweight</td>
+           </tr>
+           <tr>
+            <td>18.5-24.9</td>
+            <td>Normal</td>
+           </tr>
+           <tr>
+            <td>25-29.9</td>
+            <td>Overweight</td>
+           </tr>
+           <tr>
+            <td>30 or above</td>
+            <td>Obese</td>
+           </tr>
+        </table>
+</div>
+
+    </div>
+    <div id="inputs">
+        <div id="weightIn">
+        <label for="weight">Enter you weight:</label>
+        <input type="text" name="weight" id="weight">
+        <label for="kg">kilograms(kg)</label>
+    </div>
+    <div id="heightIn">
+        <label for="height">Enter you height:</label>
+        <input type="text" name="height" id="height">
+        <label for="cm">centimeters(cm)</label>
+    </div>
+    <button id="btn" onclick="calBMI()">Check</button>
+    </div>
+    <div id="result"></div>
+    
+</body>
+<script src="script.js"></script>
+</html>
